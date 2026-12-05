@@ -7,6 +7,6 @@
     "version": "changeset version && ./scripts/sync-version.sh"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3"
+    "@changesets/cli": "^3.1.0"
   }
 }
